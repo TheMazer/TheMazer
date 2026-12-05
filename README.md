@@ -1,5 +1,5 @@
 <h1 align="center">Hello, World! I am <a href="https://github.com/" target="_blank">Mazer</a> <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32"></h1>
-<h4 align="center">Hey, I am a Russian full-stack developer. Currently, I'm engaged in Game Development.</h4>
+<h4 align="center">Full-stack developer. Currently engaged in Game Development.</h4>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/TheMazer/TheMazer/output/github-contribution-grid-snake-dark.svg">
@@ -8,6 +8,8 @@
 </picture>
 
 <h2>👨‍💻 Tech Stack</h2>
+
+> pending update
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
